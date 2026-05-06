@@ -1,0 +1,7 @@
+# Reflection
+
+For my capstone project, I created a multi-page website called Neon Nexus. I wanted to make something more creative than a regular portfolio, so I designed it like a fictional cyberpunk mission hub. For the layout, I kept the pages simple and organized with a header, navigation bar, main content area, sections, and a footer. I also used cards to separate information, especially on the Missions page, so each mission had its own title, description, and link. The dark background with bright neon colors helped match the theme while still making the content easy to read.
+
+I kept the design consistent by using one shared CSS file for all three pages. This helped the Home, Missions, and About pages look like they belonged to the same site. I reused classes such as `.section`, `.card`, `.project-card`, `.btn`, and `.image-card` instead of creating new styles for every single part. I also used CSS variables for colors, spacing, fonts, and other design values. This made the stylesheet easier to manage because I could update important styles in one place.
+
+For accessibility, I tried to make the site easy to navigate and read. I used semantic HTML elements like `header`, `nav`, `main`, `section`, `article`, and `footer` so the structure was clear. I added alt text to each image, used labels for the contact form inputs, and included visible focus states for links, buttons, and form fields. I also made sure the site was responsive so it works better on both desktop and mobile screens.
